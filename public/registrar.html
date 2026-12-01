@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+ <head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport">
+  <meta content="#0755d8" name="theme-color">
+  <title>
+   Registrar item | Achados & Perdidos
+  </title>
+  <link href="/favicon_io/favicon-32x32.png" rel="icon">
+  <link href="/estilos/site.css" rel="stylesheet">
+  <script defer src="/scripts/app.js">
+  </script>
+ </head>
+ <body class="authenticated" data-page="registrar">
+  <header class="site-header" id="site-header">
+   <a aria-label="Achados e Perdidos da Escola" class="brand" href="/home.html">
+    <img alt src="/imagens/mochila azul.png">
+    <span>
+     <b>
+      Achados &
+      <br>
+      Perdidos
+     </b>
+     <small>
+      da Escola
+     </small>
+    </span>
+   </a>
+   <div id="header-search">
+   </div>
+   <button aria-expanded="false" aria-label="Abrir menu" class="menu-toggle icon-button" id="menu-toggle">
+   </button>
+   <nav aria-label="Navega&ccedil;&atilde;o principal" id="desktop-nav">
+   </nav>
+  </header>
+  <div aria-live="polite" hidden id="notice" role="status">
+  </div>
+  <main class="content register-page">
+   <div class="page-heading">
+    <a aria-label="Voltar" class="back" href="/home.html">
+     &larr;
+    </a>
+    <div>
+     <h1>
+      Registrar item
+     </h1>
+     <p>
+      Preencha as informa&ccedil;&otilde;es
+     </p>
+    </div>
+   </div>
+   <form id="item-form">
+    <div class="register-grid">
+     <label class="photo-box" for="photo">
+      <img alt class="camera" src="/imagens/camera azul.png">
+      <span>
+       Adicionar foto
+      </span>
+      <small>
+       JPG, PNG ou WebP &middot; at&eacute; 4 MB
+      </small>
+      <img alt="Pr&eacute;via da foto" hidden id="preview">
+      <input accept="image/jpeg,image/png,image/webp" id="photo" name="photo" required type="file">
+     </label>
+     <div class="register-fields">
+      <label class="field">
+       <span class="sr-only">
+        Nome do objeto
+       </span>
+       <span aria-hidden="true" class="field-icon" data-icon="tag">
+       </span>
+       <input aria-label="Nome do objeto" maxlength="120" name="name" placeholder="Nome do objeto" required type="text">
+      </label>
+      <label class="field">
+       <span class="field-icon" data-icon="grid">
+       </span>
+       <span class="sr-only">
+        Categoria
+       </span>
+       <select name="category" required>
+        <option value>
+         Categoria
+        </option>
+        <option>
+         Material escolar
+        </option>
+        <option>
+         Eletr&ocirc;nicos
+        </option>
+        <option>
+         Documentos
+        </option>
+        <option>
+         Roupas
+        </option>
+        <option>
+         Acess&oacute;rios
+        </option>
+        <option>
+         Outros
+        </option>
+       </select>
+      </label>
+      <label class="field">
+       <span class="sr-only">
+        Local encontrado
+       </span>
+       <span aria-hidden="true" class="field-icon" data-icon="pin">
+       </span>
+       <input aria-label="Local encontrado" maxlength="180" name="location" placeholder="Local encontrado" required type="text">
+      </label>
+      <label class="date-field">
+       Data e hor&aacute;rio encontrado
+       <input name="found_at" required type="datetime-local">
+      </label>
+      <label class="sr-only" for="description">
+       Descri&ccedil;&atilde;o (opcional)
+      </label>
+      <textarea id="description" maxlength="2000" name="description" placeholder="Descri&ccedil;&atilde;o (opcional)"></textarea>
+     </div>
+    </div>
+    <p class="form-message" hidden role="alert">
+    </p>
+    <button class="btn primary publish" type="submit">
+     Publicar item
+    </button>
+   </form>
+  </main>
+  <nav aria-label="Navega&ccedil;&atilde;o inferior" id="mobile-nav">
+  </nav>
+ </body>
+</html>

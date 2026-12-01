@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+ <head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport">
+  <meta content="#0755d8" name="theme-color">
+  <title>
+   Detalhes do item | Achados & Perdidos
+  </title>
+  <link href="/favicon_io/favicon-32x32.png" rel="icon">
+  <link href="/estilos/site.css" rel="stylesheet">
+  <script defer src="/scripts/app.js">
+  </script>
+ </head>
+ <body class="authenticated" data-page="detalhes">
+  <header class="site-header" id="site-header">
+   <a aria-label="Achados e Perdidos da Escola" class="brand" href="/home.html">
+    <img alt src="/imagens/mochila azul.png">
+    <span>
+     <b>
+      Achados &
+      <br>
+      Perdidos
+     </b>
+     <small>
+      da Escola
+     </small>
+    </span>
+   </a>
+   <div id="header-search">
+   </div>
+   <button aria-expanded="false" aria-label="Abrir menu" class="menu-toggle icon-button" id="menu-toggle">
+   </button>
+   <nav aria-label="Navega&ccedil;&atilde;o principal" id="desktop-nav">
+   </nav>
+  </header>
+  <div aria-live="polite" hidden id="notice" role="status">
+  </div>
+  <main class="content details-page">
+   <a class="back back-text" href="/itens.html">
+    &larr; Voltar para a lista
+   </a>
+   <div aria-live="polite" id="item-detail">
+   </div>
+   <dialog id="claim-dialog">
+    <form id="claim-form">
+     <h2>
+      Solicitar retirada
+     </h2>
+     <p>
+      Descreva caracter&iacute;sticas que ajudem a gest&atilde;o a confirmar que o objeto &eacute; seu.
+     </p>
+     <label>
+      Comprova&ccedil;&atilde;o de propriedade
+      <textarea maxlength="1500" minlength="10" name="proof" placeholder="Ex.: marca, detalhes, local em que perdeu..." required></textarea>
+     </label>
+     <p class="form-message" hidden role="alert">
+     </p>
+     <div class="dialog-actions">
+      <button class="btn outline close-dialog" type="button">
+       Cancelar
+      </button>
+      <button class="btn primary" type="submit">
+       Enviar solicita&ccedil;&atilde;o
+      </button>
+     </div>
+    </form>
+   </dialog>
+  </main>
+  <nav aria-label="Navega&ccedil;&atilde;o inferior" id="mobile-nav">
+  </nav>
+ </body>
+</html>

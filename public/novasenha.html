@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+ <head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport">
+  <meta content="#0755d8" name="theme-color">
+  <title>
+   Nova senha | Achados & Perdidos
+  </title>
+  <link href="/favicon_io/favicon-32x32.png" rel="icon">
+  <link href="/estilos/site.css" rel="stylesheet">
+  <script defer src="/scripts/app.js">
+  </script>
+ </head>
+ <body class="public" data-page="novasenha">
+  <div aria-live="polite" hidden id="notice" role="status">
+  </div>
+  <main class="auth">
+   <a aria-label="Voltar ao in&iacute;cio" class="back auth-back" href="/index.html">
+    &larr;
+   </a>
+   <img alt="Achados e Perdidos" class="auth-logo" src="/imagens/mochila branca.png">
+   <h1>
+    Recuperar senha
+   </h1>
+   <p class="auth-sub">
+    Escolha sua nova senha
+   </p>
+   <form class="auth-form" id="auth-form">
+    <label class="field password-field">
+     <span class="sr-only">
+      Nova senha
+     </span>
+     <span aria-hidden="true" class="field-icon" data-icon="lock">
+     </span>
+     <input aria-label="Nova senha" autocomplete="new-password" maxlength="128" minlength="8" name="password" placeholder="Nova senha" required type="password">
+     <button aria-label="Mostrar senha" class="icon-button reveal" data-icon="eye" type="button">
+     </button>
+    </label>
+    <label class="field password-field">
+     <span class="sr-only">
+      Confirmar senha
+     </span>
+     <span aria-hidden="true" class="field-icon" data-icon="lock">
+     </span>
+     <input aria-label="Confirmar senha" autocomplete="new-password" maxlength="128" minlength="8" name="confirm" placeholder="Confirmar senha" required type="password">
+     <button aria-label="Mostrar senha" class="icon-button reveal" data-icon="eye" type="button">
+     </button>
+    </label>
+    <p class="form-message" hidden role="alert">
+    </p>
+    <button class="btn primary" type="submit">
+     Confirmar senha
+    </button>
+   </form>
+   <div class="or">
+    <span>
+    </span>
+    ou
+    <span>
+    </span>
+   </div>
+   <a class="btn outline auth-create" href="/criarconta.html">
+    Criar conta
+   </a>
+   <p class="auth-foot">
+    J&aacute; tem uma conta?
+    <a href="/login.html">
+     Entrar
+    </a>
+   </p>
+   <p class="terms">
+    Ao continuar, voc&ecirc; concorda com nossos
+    <a href="/termos.html">
+     Termos de Uso e Privacidade.
+    </a>
+   </p>
+  </main>
+ </body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+ <head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport">
+  <meta content="#0755d8" name="theme-color">
+  <title>
+   Entrar | Achados & Perdidos
+  </title>
+  <link href="/favicon_io/favicon-32x32.png" rel="icon">
+  <link href="/estilos/site.css" rel="stylesheet">
+  <script defer src="/scripts/app.js">
+  </script>
+ </head>
+ <body class="public" data-page="login">
+  <div aria-live="polite" hidden id="notice" role="status">
+  </div>
+  <main class="auth">
+   <a aria-label="Voltar ao in&iacute;cio" class="back auth-back" href="/index.html">
+    &larr;
+   </a>
+   <img alt="Achados e Perdidos" class="auth-logo" src="/imagens/mochila branca.png">
+   <h1>
+    Bem-vindo!
+   </h1>
+   <p class="auth-sub">
+    Fa&ccedil;a login para continuar
+   </p>
+   <form class="auth-form" id="auth-form">
+    <label class="field">
+     <span class="sr-only">
+      E-mail
+     </span>
+     <span aria-hidden="true" class="field-icon" data-icon="mail">
+     </span>
+     <input aria-label="E-mail" autocomplete="username" maxlength="254" name="email" placeholder="E-mail" required type="email">
+    </label>
+    <label class="field password-field">
+     <span class="sr-only">
+      Senha
+     </span>
+     <span aria-hidden="true" class="field-icon" data-icon="lock">
+     </span>
+     <input aria-label="Senha" autocomplete="current-password" maxlength="128" name="password" placeholder="Senha" required type="password">
+     <button aria-label="Mostrar senha" class="icon-button reveal" data-icon="eye" type="button">
+     </button>
+    </label>
+    <a class="forgot" href="/esquecisenha.html">
+     Esqueci minha senha
+    </a>
+    <p class="form-message" hidden role="alert">
+    </p>
+    <button class="btn primary" type="submit">
+     Entrar
+    </button>
+   </form>
+   <div class="or">
+    <span>
+    </span>
+    ou
+    <span>
+    </span>
+   </div>
+   <a class="btn outline auth-create" href="/criarconta.html">
+    Criar conta
+   </a>
+   <p class="terms">
+    Ao continuar, voc&ecirc; concorda com nossos
+    <a href="/termos.html">
+     Termos de Uso e Privacidade.
+    </a>
+   </p>
+  </main>
+ </body>
+</html>

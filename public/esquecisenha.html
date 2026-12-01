@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+ <head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport">
+  <meta content="#0755d8" name="theme-color">
+  <title>
+   Recuperar senha | Achados & Perdidos
+  </title>
+  <link href="/favicon_io/favicon-32x32.png" rel="icon">
+  <link href="/estilos/site.css" rel="stylesheet">
+  <script defer src="/scripts/app.js">
+  </script>
+ </head>
+ <body class="public" data-page="esquecisenha">
+  <div aria-live="polite" hidden id="notice" role="status">
+  </div>
+  <main class="auth">
+   <a aria-label="Voltar ao in&iacute;cio" class="back auth-back" href="/index.html">
+    &larr;
+   </a>
+   <img alt="Achados e Perdidos" class="auth-logo" src="/imagens/mochila branca.png">
+   <h1>
+    Recuperar senha
+   </h1>
+   <p class="auth-sub">
+    Informe o e-mail da sua conta para receber um link seguro.
+   </p>
+   <form class="auth-form" id="auth-form">
+    <label class="field">
+     <span class="sr-only">
+      E-mail
+     </span>
+     <span aria-hidden="true" class="field-icon" data-icon="mail">
+     </span>
+     <input aria-label="E-mail" autocomplete="email" maxlength="254" name="email" placeholder="E-mail" required type="email">
+    </label>
+    <p class="form-message" hidden role="alert">
+    </p>
+    <button class="btn primary" type="submit">
+     Enviar link
+    </button>
+   </form>
+   <p class="auth-foot">
+    <a href="/login.html">
+     Voltar para entrar
+    </a>
+   </p>
+   <p class="terms">
+    Ao continuar, voc&ecirc; concorda com nossos
+    <a href="/termos.html">
+     Termos de Uso e Privacidade.
+    </a>
+   </p>
+  </main>
+ </body>
+</html>

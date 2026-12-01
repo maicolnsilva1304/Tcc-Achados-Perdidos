@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+ <head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport">
+  <meta content="#0755d8" name="theme-color">
+  <title>
+   Solicita&ccedil;&otilde;es | Achados & Perdidos
+  </title>
+  <link href="/favicon_io/favicon-32x32.png" rel="icon">
+  <link href="/estilos/site.css" rel="stylesheet">
+  <script defer src="/scripts/app.js">
+  </script>
+ </head>
+ <body class="authenticated" data-page="solicitacoes">
+  <header class="site-header" id="site-header">
+   <a aria-label="Achados e Perdidos da Escola" class="brand" href="/home.html">
+    <img alt src="/imagens/mochila azul.png">
+    <span>
+     <b>
+      Achados &
+      <br>
+      Perdidos
+     </b>
+     <small>
+      da Escola
+     </small>
+    </span>
+   </a>
+   <div id="header-search">
+   </div>
+   <button aria-expanded="false" aria-label="Abrir menu" class="menu-toggle icon-button" id="menu-toggle">
+   </button>
+   <nav aria-label="Navega&ccedil;&atilde;o principal" id="desktop-nav">
+   </nav>
+  </header>
+  <div aria-live="polite" hidden id="notice" role="status">
+  </div>
+  <main class="content requests-page">
+   <div class="page-heading">
+    <a aria-label="Voltar" class="back" href="/home.html">
+     &larr;
+    </a>
+    <div>
+     <h1>
+      Solicita&ccedil;&otilde;es
+     </h1>
+     <p>
+      Acompanhe suas solicita&ccedil;&otilde;es e pedidos
+     </p>
+    </div>
+   </div>
+   <div class="request-filters" id="filtros">
+    <button aria-pressed="true" class="filter-btn" data-status>
+     Tudo
+    </button>
+    <button aria-pressed="false" class="filter-btn" data-status="pending">
+     <span data-icon="clock">
+     </span>
+     Em an&aacute;lise
+    </button>
+    <button aria-pressed="false" class="filter-btn" data-status="denied">
+     <span data-icon="ban">
+     </span>
+     Negada
+    </button>
+    <button aria-pressed="false" class="filter-btn" data-status="approved">
+     <span data-icon="check-circle">
+     </span>
+     Aprovada
+    </button>
+    <button aria-pressed="false" class="filter-btn" data-status="delivered">
+     <span data-icon="check">
+     </span>
+     Entregues
+    </button>
+   </div>
+   <div aria-live="polite" class="item-grid requests-grid" id="lista-solicitacoes">
+   </div>
+   <aside class="info-banner">
+    <img alt class="" src="/imagens/escudo cadeado.png">
+    <div>
+     <h3>
+      Como funciona?
+     </h3>
+     <p>
+      Depois de solicitar um item, a equipe ir&aacute; analisar seu pedido. Voc&ecirc; ser&aacute; notificado sobre qualquer atualiza&ccedil;&atilde;o.
+     </p>
+    </div>
+   </aside>
+  </main>
+  <nav aria-label="Navega&ccedil;&atilde;o inferior" id="mobile-nav">
+  </nav>
+ </body>
+</html>

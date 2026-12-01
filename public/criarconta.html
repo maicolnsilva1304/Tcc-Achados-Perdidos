@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+ <head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport">
+  <meta content="#0755d8" name="theme-color">
+  <title>
+   Criar conta | Achados & Perdidos
+  </title>
+  <link href="/favicon_io/favicon-32x32.png" rel="icon">
+  <link href="/estilos/site.css" rel="stylesheet">
+  <script defer src="/scripts/app.js">
+  </script>
+ </head>
+ <body class="public" data-page="criarconta">
+  <div aria-live="polite" hidden id="notice" role="status">
+  </div>
+  <main class="auth signup">
+   <a aria-label="Voltar ao in&iacute;cio" class="back auth-back" href="/index.html">
+    &larr;
+   </a>
+   <img alt="Achados e Perdidos" class="auth-logo" src="/imagens/mochila branca.png">
+   <h1>
+    Criar conta
+   </h1>
+   <p class="auth-sub">
+    Preencha seus dados
+   </p>
+   <form class="auth-form" id="auth-form">
+    <label class="field">
+     <span class="sr-only">
+      Nome completo
+     </span>
+     <span aria-hidden="true" class="field-icon" data-icon="user">
+     </span>
+     <input aria-label="Nome completo" autocomplete="name" maxlength="120" name="name" placeholder="Nome completo" required type="text">
+    </label>
+    <label class="field">
+     <span class="sr-only">
+      Turma
+     </span>
+     <span aria-hidden="true" class="field-icon" data-icon="school">
+     </span>
+     <input aria-label="Turma" maxlength="50" name="class_name" placeholder="Turma" required type="text">
+    </label>
+    <label class="field">
+     <span class="sr-only">
+      E-mail
+     </span>
+     <span aria-hidden="true" class="field-icon" data-icon="mail">
+     </span>
+     <input aria-label="E-mail" autocomplete="email" maxlength="254" name="email" placeholder="E-mail" required type="email">
+    </label>
+    <label class="field password-field">
+     <span class="sr-only">
+      Senha
+     </span>
+     <span aria-hidden="true" class="field-icon" data-icon="lock">
+     </span>
+     <input aria-label="Senha" autocomplete="new-password" maxlength="128" minlength="8" name="password" placeholder="Senha" required type="password">
+     <button aria-label="Mostrar senha" class="icon-button reveal" data-icon="eye" type="button">
+     </button>
+    </label>
+    <label class="field password-field">
+     <span class="sr-only">
+      Confirmar senha
+     </span>
+     <span aria-hidden="true" class="field-icon" data-icon="lock">
+     </span>
+     <input aria-label="Confirmar senha" autocomplete="new-password" maxlength="128" minlength="8" name="confirm" placeholder="Confirmar senha" required type="password">
+     <button aria-label="Mostrar senha" class="icon-button reveal" data-icon="eye" type="button">
+     </button>
+    </label>
+    <p class="form-message" hidden role="alert">
+    </p>
+    <button class="btn primary" type="submit">
+     Cadastrar
+    </button>
+   </form>
+   <p class="auth-foot">
+    J&aacute; tem uma conta?
+    <a href="/login.html">
+     Entrar
+    </a>
+   </p>
+   <p class="terms">
+    Ao continuar, voc&ecirc; concorda com nossos
+    <a href="/termos.html">
+     Termos de Uso e Privacidade.
+    </a>
+   </p>
+  </main>
+ </body>
+</html>
