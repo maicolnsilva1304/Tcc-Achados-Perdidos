@@ -9,6 +9,9 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
 
+
+
+
 ROOT = Path(__file__).resolve().parent
 PUBLIC = ROOT / 'public'
 # .env é opcional; variáveis do sistema têm precedência.
